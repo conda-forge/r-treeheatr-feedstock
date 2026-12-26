@@ -3,7 +3,7 @@
 
 package:
   name: r-treeheatr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 641bec9b5e2a9ef1227efa3035db848a9218e45fb997cece467456c5250fd1bf
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
